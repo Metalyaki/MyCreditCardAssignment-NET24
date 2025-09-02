@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "b7H0GZMqRCxwTaME5ydMJNEfBND9xC3reQPQ/DK+SOg=",
+  "Source": "CreditCard",
+  "BasePath": "_content/CreditCard",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
