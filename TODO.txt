@@ -1,0 +1,4 @@
+Du har precis skapat din klass i models och dbmodels. Se över om du måste testa den eller 
+gå på nästa steg i exercisen.
+
+Om du ska skapa endpoint måste du börja med att att lösa DI i din program.cs
